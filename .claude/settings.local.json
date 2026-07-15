@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(start index.html)",
+      "Bash(start https://eisfavorite.de)",
+      "Bash(explorer:*)",
+      "Bash(powershell:*)",
+      "Bash(copy:*)",
+      "Bash(start \"C:\\Users\\aagne\\OneDrive\\Desktop\\EisFavorite\\index.html\")",
+      "Bash(start \"C:\\Users\\aagne\\OneDrive\\Desktop\\EisFavorite\\emailjs-template-config.html\")",
+      "Bash(start \"C:\\Users\\aagne\\OneDrive\\Desktop\\EisFavorite\\test-distance.html\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

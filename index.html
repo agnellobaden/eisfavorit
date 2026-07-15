@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium Eiscatering & mobiler Eiswagen für Hochzeiten, Firmen-Events, Schulen, KiTas und Vereine in Kuppenheim, Rastatt & Umgebung.">
+    <meta property="og:image" content="https://eisfavorite.de/og-image.png">
+    <title>Eisfavorite Agnello - Premium Eiscatering & mobiler Eiswagen</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZ6H3DFEK2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied'
+        });
+        gtag('config', 'G-RZ6H3DFEK2', { 'anonymize_ip': true });
+    </script>
+
+    <!-- Microsoft Clarity -->
+    <!-- Deaktiviert bis API-Keys konfiguriert sind
+    <script type="text/javascript">
+        (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+            t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "YOUR_CLARITY_ID");
+    </script>
+    -->
+
+    <!-- Google Maps Distance Matrix API -->
+    <!-- Deaktiviert bis API-Key konfiguriert ist (siehe GOOGLE_MAPS_SETUP.txt)
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+    -->
+
+    <!-- Leaflet Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // HIER DEINEN EMAILJS PUBLIC KEY EINTRAGEN (zu finden unter Account > API Keys)
+            emailjs.init("3idcaupgKClKxWvX8");
+        })();
+    </script>
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Eisfavorite Agnello",
+        "image": "https://eisfavorite.de/og-image.png",
+        "description": "Premium Eiscatering & mobiler Eiswagen für Events",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Favoritstraße 11",
+            "addressLocality": "Kuppenheim",
+            "postalCode": "76456",
+            "addressCountry": "DE"
+        },
+        "telephone": "+4917656813172",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "25"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Cookie Consent -->
+    <div id="cookie-consent" class="cookie-consent">
+        <div class="cookie-content">
+            <p>Wir verwenden Cookies, um Ihre Erfahrung zu verbessern. Mit der Nutzung unserer Website stimmen Sie
+                unserer Cookie-Nutzung zu.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn-accept">Akzeptieren</button>
+                <button id="decline-cookies" class="btn-decline">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="Eisfavorite Agnello Logo" class="logo-img">
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#sorten">SORTEN</a></li>
+                <li><a href="#catering">CATERING</a></li>
+                <li><a href="#planer">PLANER</a></li>
+                <li><a href="#ablauf">ABLAUF</a></li>
+                <li><a href="#bewertungen">BEWERTUNGEN</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#kontakt" class="btn-anfragen">ANFRAGEN</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <picture>
+                <source srcset="images/hero-eiswagen.webp" type="image/webp">
+                <img src="images/hero-eiswagen.jpg" alt="Eisfavorite Eiswagen bei Event" class="hero-image">
+            </picture>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                PREMIUM EISCATERING &<br>
+                <span class="highlight">MOBILER EISWAGEN</span>
+            </h1>
+            <div class="hero-badges">
+                <div class="badge">
+                    <span class="badge-icon">🏆</span>
+                    <span>PREIS-LEISTUNGS-SIEGER (AB 200€)</span>
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">🎯</span>
+                    <span>TRANSPARENTER EIS-EVENT-PLANER</span>
+                </div>
+            </div>
+            <div class="hero-banner">
+                <p>Miete unseren Eiswagen für Hochzeiten, Firmen-Events, Schulen, KiTas, Vereine und andere Feste in
+                    Kuppenheim, Rastatt & Umgebung.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sorten Section -->
+    <section id="sorten" class="section sorten-section">
+        <div class="container">
+            <h2 class="section-title-new">UNSERE <span class="highlight-new">EISSORTEN</span></h2>
+
+            <!-- Spaghetti Spezialitäten -->
+            <h3 class="subsection-title">UNSERE SPAGHETTI-<span class="highlight-new">SPEZIALITÄTEN</span></h3>
+
+            <div class="spaghetti-grid">
+                <div class="spaghetti-card">
+                    <div class="premium-badge">PREMIUM</div>
+                    <div class="spaghetti-image-wrapper">
+                        <img src="images/spaghetti-vanille.jpg"
+                             alt="Spaghetti Eis Vanille"
+                             class="spaghetti-img"
+                             onerror="this.src='https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=400&fit=crop'">
+                    </div>
+                    <h4>SPAGHETTI EIS<br>VANILLE</h4>
+                    <p class="spaghetti-desc">Der Klassiker mit Erdbeersauce &<br>Kokosraspeln</p>
+                    <a href="#kontakt" class="btn-spaghetti">JETZT ANFRAGEN →</a>
+                </div>
+                <div class="spaghetti-card">
+                    <div class="premium-badge">PREMIUM</div>
+                    <div class="spaghetti-image-wrapper">
+                        <img src="images/spaghetti-schoko.jpg"
+                             alt="Spaghetti Eis Schokolade"
+                             class="spaghetti-img"
+                             onerror="this.src='https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&h=400&fit=crop'">
+                    </div>
+                    <h4>SPAGHETTI EIS<br>SCHOKO</h4>
+                    <p class="spaghetti-desc">Für Schoko-Liebhaber mit feiner Sauce</p>
+                    <a href="#planer" class="btn-spaghetti">ZUM PLANER →</a>
+                </div>
+            </div>
+
+            <!-- Einzelne Eissorten -->
+            <div class="einzelsorten-grid">
+                <div class="einzelsorte-card pink-accent">
+                    <div class="einzelsorte-image-wrapper">
+                        <img src="images/dunkle-schokolade.jpg"
+                             alt="Dunkle Schokolade"
+                             class="einzelsorte-img"
+                             onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&h=200&fit=crop'">
+                    </div>
+                    <h4>DUNKLE<br>SCHOKOLADE</h4>
+                    <p>Intensiver Kakao,<br>zartschmelzend & herb</p>
+                </div>
+                <div class="einzelsorte-card cyan-accent">
+                    <div class="einzelsorte-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=200&h=200&fit=crop"
+                             alt="Bourbon Vanille"
+                             class="einzelsorte-img"
+                             onerror="this.src='images/bourbon-vanille.jpg'">
+                    </div>
+                    <h4>BOURBON<br>VANILLE</h4>
+                    <p>Edle Madagaskar-Vanille,<br>cremig & süß</p>
+                </div>
+                <div class="einzelsorte-card cyan-accent">
+                    <div class="einzelsorte-image-wrapper">
+                        <img src="images/pistazie.jpg"
+                             alt="Pistazie"
+                             class="einzelsorte-img"
+                             onerror="this.src='https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=200&h=200&fit=crop'">
+                    </div>
+                    <h4>PISTAZIE</h4>
+                    <p>Geröstete Pistazien aus<br>Bronte</p>
+                </div>
+                <div class="einzelsorte-card cyan-accent">
+                    <div class="einzelsorte-image-wrapper">
+                        <img src="images/garten-erdbeere.jpg"
+                             alt="Garten-Erdbeere"
+                             class="einzelsorte-img"
+                             onerror="this.src='https://images.unsplash.com/photo-1488900128323-21503983a07e?w=200&h=200&fit=crop'">
+                    </div>
+                    <h4>GARTEN-<br>ERDBEERE</h4>
+                    <p>Ein fruchtiges, veganes<br>Sorbet-Erlebnis</p>
+                </div>
+                <div class="einzelsorte-card cyan-accent">
+                    <div class="einzelsorte-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=200&h=200&fit=crop"
+                             alt="Delfino"
+                             class="einzelsorte-img"
+                             onerror="this.src='images/delfino.jpg'">
+                    </div>
+                    <h4>DELFINO</h4>
+                    <p>Kinder lieben es, weil es die<br>Zunge blau färbt</p>
+                </div>
+            </div>
+
+            <!-- Eissorten Listen -->
+            <div class="eissorten-listen-grid">
+                <div class="eissorten-box">
+                    <h3 class="box-title pink-title">MILCHEIS KLASSIKER & SPECIALS</h3>
+                    <div class="eissorten-columns">
+                        <div class="eissorten-column">
+                            <div class="eis-item">🍫 Schokolade</div>
+                            <div class="eis-item">💚 Pistazie</div>
+                            <div class="eis-item">🤍 Stracciatella</div>
+                            <div class="eis-item">🥥 Kokos</div>
+                            <div class="eis-item">🥛 Joghurt</div>
+                            <div class="eis-item">🤍 Weiße Schokolade</div>
+                            <div class="eis-item">🐬 Delfino</div>
+                            <div class="eis-item">🍐 Waldmeister</div>
+                        </div>
+                        <div class="eissorten-column">
+                            <div class="eis-item">🌸 Vanille</div>
+                            <div class="eis-item">🍌 Banane</div>
+                            <div class="eis-item">🌰 Haselnuss</div>
+                            <div class="eis-item">🍪 Cookie</div>
+                            <div class="eis-item">🍬 Trüffel</div>
+                            <div class="eis-item">🍷 Malaga</div>
+                            <div class="eis-item">🍒 Joghurt-Kirsch</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="eissorten-box">
+                    <h3 class="box-title pink-title">FRUCHTEIS <span class="vegan-subtitle">(VEGAN & LAKTOSEFREI)</span>
+                    </h3>
+                    <div class="eissorten-columns">
+                        <div class="eissorten-column">
+                            <div class="eis-item">🍓 Erdbeere</div>
+                            <div class="eis-item">🍋 Zitrone</div>
+                            <div class="eis-item">💗 Himbeere</div>
+                            <div class="eis-item">🍍 Ananas</div>
+                            <div class="eis-item">🍹 Exotic Cocktail</div>
+                        </div>
+                        <div class="eissorten-column">
+                            <div class="eis-item">🥭 Mango</div>
+                            <div class="eis-item">🍈 Melone</div>
+                            <div class="eis-item">🧡 Aprikose</div>
+                            <div class="eis-item">💜 Johannisbeere</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sorten-cta">
+                <a href="#kontakt" class="btn-sorten-cta">JETZT SORTEN AUSWÄHLEN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catering Section -->
+    <section id="catering" class="section catering-section">
+        <div class="container">
+            <h2 class="section-title">Premium <span class="highlight">Eiscatering</span></h2>
+            <div class="catering-grid">
+                <div class="catering-card">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop"
+                         alt="Eiswagen bei Hochzeit"
+                         onerror="this.src='images/hochzeit.jpg'">
+                    <h3>Hochzeiten</h3>
+                    <p>Der perfekte Sweet-Moment für eure Traumhochzeit. Stilvoller Eiswagen als Highlight.</p>
+                    <a href="#kontakt" class="btn-mehr">Mehr erfahren</a>
+                </div>
+                <div class="catering-card">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&h=400&fit=crop"
+                         alt="Eiswagen bei Firmenevent"
+                         onerror="this.src='images/firmen.jpg'">
+                    <h3>Firmen-Events</h3>
+                    <p>Begeistern Sie Mitarbeiter & Kunden mit unserem mobilen Eiswagen für Ihr Event.</p>
+                    <a href="#kontakt" class="btn-mehr">Mehr erfahren</a>
+                </div>
+                <div class="catering-card">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop"
+                         alt="Eiswagen bei Schulfest"
+                         onerror="this.src='images/schule.jpg'">
+                    <h3>Schulen & KiTas</h3>
+                    <p>Sommerfeste, Sportfeste & Aktionstage - ein Highlight für Kinder und Eltern.</p>
+                    <a href="#kontakt" class="btn-mehr">Mehr erfahren</a>
+                </div>
+                <div class="catering-card">
+                    <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=400&fit=crop"
+                         alt="Eiswagen bei Vereinsfest"
+                         onerror="this.src='images/verein.jpg'">
+                    <h3>Vereinsfeste</h3>
+                    <p>Sport-, Musik- & Dorfeste - unser Eiswagen sorgt für Abkühlung & gute Laune.</p>
+                    <a href="#kontakt" class="btn-mehr">Mehr erfahren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planer Section -->
+    <section id="planer" class="section planer-section">
+        <div class="container">
+            <h1 class="planer-main-title">PLANEN SIE IHR <span class="highlight-pink">ERLEBNIS</span></h1>
+            <h2 class="planer-subtitle">EIS EVENT PLANER</h2>
+
+            <div class="planer-content">
+                <!-- Left Side: Configuration -->
+                <div class="planer-left">
+                    <!-- Gästeanzahl -->
+                    <div class="planer-box">
+                        <h3 class="planer-box-title">GÄSTEANZAHL</h3>
+                        <div class="guest-controls">
+                            <button class="btn-guest-minus" id="guest-minus">−</button>
+                            <input type="range" id="guest-slider" min="10" max="500" value="50" step="10">
+                            <span class="guest-number" id="guest-number">50</span>
+                            <button class="btn-guest-plus" id="guest-plus">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Kugeln pro Gast -->
+                    <div class="planer-box">
+                        <h3 class="planer-box-title">KUGELN PRO GAST</h3>
+                        <div class="scoops-controls">
+                            <button class="scoop-btn" data-scoops="1">
+                                <span class="scoop-icon">🍦</span>
+                                <span class="scoop-number">1</span>
+                            </button>
+                            <button class="scoop-btn active" data-scoops="2">
+                                <span class="scoop-icon">🍨</span>
+                                <span class="scoop-number">2</span>
+                            </button>
+                            <button class="scoop-btn" data-scoops="3">
+                                <span class="scoop-icon">🍧</span>
+                                <span class="scoop-number">3</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Event Standort -->
+                    <div class="planer-box">
+                        <h3 class="planer-box-title">EVENT STANDORT</h3>
+                        <div class="location-input-wrapper">
+                            <input type="text" id="location-input" class="location-input"
+                                   placeholder="Standort wird benötigt um Anfahrt zu berechnen">
+                            <button class="location-search-btn">🔍</button>
+                        </div>
+                        <div id="map-container" style="display: none; height: 200px; width: 100%; margin-top: 15px; border-radius: 12px; overflow: hidden; border: 2px solid rgba(0,0,0,0.1);"></div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Wunschsorten -->
+                <div class="planer-right">
+                    <div class="wunschsorten-header">
+                        <h3 class="planer-box-title">WUNSCHSORTEN</h3>
+                        <span class="selected-count"><span id="selected-count">0</span> von 3</span>
+                    </div>
+                    <p class="wunschsorten-info">Wir haben immer 15 Sorten an Bord. Reserviere hier deine 3 Wunschsorten, damit sie zu 100% am Eventtag in unserem Eisauto sind!</p>
+
+                    <div class="eissorten-grid-planer">
+                        <div class="eissorte-item" data-sorte="schokolade">
+                            <div class="eissorte-icon">🍫</div>
+                            <div class="eissorte-name">Schokolade</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="vanille">
+                            <div class="eissorte-icon">🌸</div>
+                            <div class="eissorte-name">Vanille</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="pistazie">
+                            <div class="eissorte-icon">💚</div>
+                            <div class="eissorte-name">Pistazie</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="banane">
+                            <div class="eissorte-icon">🍌</div>
+                            <div class="eissorte-name">Banane</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="erdbeere">
+                            <div class="eissorte-icon">🍓</div>
+                            <div class="eissorte-name">Erdbeere</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="mango">
+                            <div class="eissorte-icon">🥭</div>
+                            <div class="eissorte-name">Mango</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="kokos">
+                            <div class="eissorte-icon">🥥</div>
+                            <div class="eissorte-name">Kokos</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="stracciatella">
+                            <div class="eissorte-icon">🤍</div>
+                            <div class="eissorte-name">Stracciatella</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="haselnuss">
+                            <div class="eissorte-icon">🌰</div>
+                            <div class="eissorte-name">Haselnuss</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="zitrone">
+                            <div class="eissorte-icon">🍋</div>
+                            <div class="eissorte-name">Zitrone</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="cookie">
+                            <div class="eissorte-icon">🍪</div>
+                            <div class="eissorte-name">Cookie</div>
+                        </div>
+                        <div class="eissorte-item" data-sorte="joghurt">
+                            <div class="eissorte-icon">🥛</div>
+                            <div class="eissorte-name">Joghurt</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary Box -->
+            <div class="planer-summary">
+                <div class="summary-item">
+                    <div class="summary-icon">🍦</div>
+                    <div class="summary-value" id="total-portions">100</div>
+                    <div class="summary-label">PORTIONEN</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon">🚚</div>
+                    <div class="summary-value" id="delivery-info">Standort fehlt</div>
+                    <div class="summary-label">ZZGL. MWST.<br>ANFAHRT</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon">💰</div>
+                    <div class="summary-value" id="total-price">180 €</div>
+                    <div class="summary-label">GESAMT INKL. ANFAHRT</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon">⏱️</div>
+                    <div class="summary-value" id="event-duration">25 Min.</div>
+                    <div class="summary-label">EVENT DAUER MINDEST. <span class="info-icon" title="Mindestdauer für Ihr Event">ⓘ</span></div>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="planer-cta">
+                <button class="btn-planer-submit">Dieses Paket unverbindlich anfragen</button>
+            </div>
+
+            <!-- Contact Hint -->
+            <div class="planer-contact-hint">
+                <p><strong>Hinweis:</strong> Falls Ihnen anstelle des Formulars der persönliche Kontakt wichtig ist, erreichen Sie uns gerne direkt:</p>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <span class="contact-icon">📞</span>
+                        <a href="tel:+4917656813172">0176 56813172</a>
+                    </div>
+                    <div class="contact-method">
+                        <span class="contact-icon">📧</span>
+                        <a href="mailto:eisfavorit@gmail.com">eisfavorit@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ablauf Section -->
+    <section id="ablauf" class="section ablauf-section">
+        <div class="container">
+            <h2 class="section-title">So läuft's <span class="highlight">ab</span></h2>
+            <div class="ablauf-content">
+                <div class="ablauf-text">
+                    <div class="ablauf-item">
+                        <h3>✓ Ankunft & Aufbau</h3>
+                        <p>Wir kommen pünktlich und bauen unseren Eiswagen an Ihrem Wunschort auf - ohne Strom- oder
+                            Wasseranschluss!</p>
+                    </div>
+                    <div class="ablauf-item">
+                        <h3>✓ Eisverkauf</h3>
+                        <p>Während Ihrer Veranstaltung servieren wir frisches, hausgemachtes Eis aus bis zu 16 Sorten.
+                        </p>
+                    </div>
+                    <div class="ablauf-item">
+                        <h3>✓ Abbau & Abreise</h3>
+                        <p>Nach dem Event bauen wir alles sauber ab - Sie müssen sich um nichts kümmern.</p>
+                    </div>
+                </div>
+                <div class="ablauf-image">
+                    <img src="https://images.unsplash.com/photo-1534113414509-0c1d44f9b284?w=800&h=600&fit=crop"
+                         alt="Italienische Küste - Süditalien Meer Entspannung"
+                         onerror="this.src='images/Truck.jpg'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bewertungen Section -->
+    <section id="bewertungen" class="section bewertungen-section">
+        <div class="container">
+            <h2 class="section-title">Das sagen unsere <span class="highlight">Kunden</span></h2>
+            <div class="rating-badge">
+                <div class="stars">★★★★★</div>
+                <p>5,0 von 5 Sternen (25 Bewertungen)</p>
+            </div>
+            <div class="bewertungen-grid">
+                <div class="bewertung-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfekter Service für unsere Hochzeit! Das Eis war köstlich und der Eiswagen ein echter
+                        Hingucker."</p>
+                    <span class="author">- Sarah M.</span>
+                </div>
+                <div class="bewertung-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Sehr professionell und zuverlässig. Unsere Firmenfeier war ein voller Erfolg dank Eisfavorite!"
+                    </p>
+                    <span class="author">- Thomas K.</span>
+                </div>
+                <div class="bewertung-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Die Kinder waren begeistert beim Schulfest. Tolle Auswahl und faire Preise!"</p>
+                    <span class="author">- Petra S.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <h2 class="faq-title-new">HÄUFIG GESTELLTE <span class="faq-highlight">FRAGEN</span></h2>
+            <div class="faq-grid">
+                <div class="faq-box">
+                    <h3 class="faq-question-new">WIE WEIT LIEFERN SIE UND WELCHE GEBIETE WERDEN ABGEDECKT?</h3>
+                    <span class="faq-arrow">→</span>
+                </div>
+                <div class="faq-box">
+                    <h3 class="faq-question-new">BENÖTIGT DER EISWAGEN VOR ORT STROM ODER WASSER?</h3>
+                    <span class="faq-arrow">→</span>
+                </div>
+                <div class="faq-box">
+                    <h3 class="faq-question-new">WAS KOSTET DIE ANMIETUNG DES EISWAGENS FÜR MEIN EVENT?</h3>
+                    <span class="faq-arrow">→</span>
+                </div>
+                <div class="faq-box">
+                    <h3 class="faq-question-new">WIE LANGE IM VORAUS SOLLTE ICH DEN EISWAGEN BUCHEN?</h3>
+                    <span class="faq-arrow">→</span>
+                </div>
+                <div class="faq-box">
+                    <h3 class="faq-question-new">WIE VIELE EISSORTEN KÖNNEN ANGEBOTEN WERDEN?</h3>
+                    <span class="faq-arrow">→</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt Section -->
+    <section id="kontakt" class="section kontakt-section">
+        <div class="container">
+            <h2 class="section-title">Jetzt <span class="highlight">anfragen</span></h2>
+
+            <!-- Multi-Step Form -->
+            <div class="multi-step-form-container">
+                <!-- Progress Bar -->
+                <div class="form-progress">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-circle">1</div>
+                        <span>Kontaktdaten</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-circle">2</div>
+                        <span>Event Details</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-circle">3</div>
+                        <span>Nachricht</span>
+                    </div>
+                </div>
+
+                <!-- Form Steps -->
+                <form class="multi-step-form" id="multi-step-form">
+
+                    <!-- Step 1: Kontaktdaten -->
+                    <div class="form-step active" data-step="1">
+                        <h3>Schritt 1: Ihre Kontaktdaten</h3>
+                        <div class="form-group">
+                            <label>Name *</label>
+                            <input type="text" name="from_name" placeholder="Vor- und Nachname" required>
+                        </div>
+                        <div class="form-group">
+                            <label>E-Mail *</label>
+                            <input type="email" name="from_email" placeholder="ihre@email.de" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon *</label>
+                            <input type="tel" name="phone_number" placeholder="z.B. 0176 12345678" required>
+                        </div>
+                        <button type="button" class="btn-next">Weiter →</button>
+                    </div>
+
+                    <!-- Step 2: Event Details -->
+                    <div class="form-step" data-step="2">
+                        <h3>Schritt 2: Event Details & Adresse</h3>
+                        <div class="form-group">
+                            <label>Art der Veranstaltung *</label>
+                            <select name="event_type" required>
+                                <option value="">Bitte wählen...</option>
+                                <option value="Hochzeit">🎊 Hochzeit</option>
+                                <option value="Firmen-Event">🏢 Firmen-Event</option>
+                                <option value="Schule/KiTa">🏫 Schule/KiTa</option>
+                                <option value="Vereinsfest">⚽ Vereinsfest</option>
+                                <option value="Private Feier">🎉 Private Feier</option>
+                                <option value="Sonstiges">✨ Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Datum *</label>
+                                <input type="date" name="event_date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Uhrzeit *</label>
+                                <input type="time" name="event_time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Anzahl Gäste (ca.)</label>
+                            <input type="number" name="guest_count" placeholder="z.B. 50" min="10">
+                        </div>
+                        
+                        <h4 style="margin-top: 20px; margin-bottom: 15px;">Adresse der Veranstaltung</h4>
+                        <div class="form-row">
+                            <div class="form-group" style="flex: 2;">
+                                <label>Straße *</label>
+                                <input type="text" name="event_street" placeholder="Straße" required>
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label>Hausnummer *</label>
+                                <input type="text" name="event_house_number" placeholder="Nr." required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group" style="flex: 1;">
+                                <label>PLZ *</label>
+                                <input type="text" name="event_zip_code" placeholder="PLZ" required>
+                            </div>
+                            <div class="form-group" style="flex: 2;">
+                                <label>Ort *</label>
+                                <input type="text" name="event_city" placeholder="Ort" required>
+                            </div>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="btn-prev">← Zurück</button>
+                            <button type="button" class="btn-next">Weiter →</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Nachricht -->
+                    <div class="form-step" data-step="3">
+                        <h3>Schritt 3: Ihre Nachricht</h3>
+                        <div class="form-group">
+                            <label>Nachricht</label>
+                            <textarea name="message" rows="6"
+                                placeholder="Erzählen Sie uns mehr über Ihre Veranstaltung, besondere Wünsche, Fragen..."></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="privacy" required>
+                                Ich akzeptiere die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> *
+                            </label>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="btn-prev">← Zurück</button>
+                            <button type="submit" class="btn-submit">Anfrage absenden 📤</button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div class="form-success" id="form-success" style="display: none;">
+                    <div class="success-icon">✅</div>
+                    <h3>Vielen Dank!</h3>
+                    <p>Ihre Anfrage wurde erfolgreich versendet. Wir melden uns schnellstmöglich bei Ihnen!</p>
+                    <button type="button" class="btn-reset" onclick="location.reload()">Neue Anfrage</button>
+                </div>
+            </div>
+
+            <!-- Kontaktinfo -->
+            <div class="kontakt-info-box">
+                <h3>Oder kontaktieren Sie uns direkt:</h3>
+                <div class="kontakt-items">
+                    <div class="kontakt-item-inline">
+                        <strong>📍</strong>
+                        <span>Favoritstraße 11, 76456 Kuppenheim</span>
+                    </div>
+                    <div class="kontakt-item-inline">
+                        <strong>📞</strong>
+                        <a href="tel:+4917656813172">0176 56813172</a>
+                    </div>
+                    <div class="kontakt-item-inline">
+                        <strong>⭐</strong>
+                        <span>5,0 ★★★★★ (25 Bewertungen)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <h4>EISFAVORITE</h4>
+                    <p>Premium Eiswagen-Catering für Hochzeiten, Firmen-<br>Events & Feste in Kuppenheim & Region.</p>
+                    <p class="made-with-love">Mit ❤️ handgemacht in Kuppenheim.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>KONTAKT</h4>
+                    <ul>
+                        <li><span class="cyan-text">Favoritstraße 11,<br>Kuppenheim</span></li>
+                        <li><span class="icon">📞</span> <a href="tel:+4917656813172" class="cyan-text">0176 56813172</a></li>
+                        <li><span class="icon">✉️</span> <a href="mailto:eisfavorit@gmail.com" class="cyan-text">eisfavorit@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>SERVICE</h4>
+                    <ul>
+                        <li><a href="#" class="cyan-text">Einsatzgebiete & Events</a></li>
+                        <li><a href="#" class="cyan-text">Firmen-Events</a></li>
+                        <li><a href="#" class="cyan-text">Hochzeits-Service</a></li>
+                        <li><a href="#" class="cyan-text">KiTas & Schulen</a></li>
+                        <li><a href="#" class="cyan-text">Vereinsfeste</a></li>
+                        <li><a href="#" class="cyan-text">Blog & News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>RECHTLICHES</h4>
+                    <ul>
+                        <li><a href="impressum.html" class="cyan-text">Impressum</a></li>
+                        <li><a href="datenschutz.html" class="cyan-text">Datenschutz</a></li>
+                        <li><a href="#" class="cyan-text">Über den Inhaber</a></li>
+                        <li><a href="#" class="cyan-text">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom-row">
+                <div class="footer-col">
+                    <h4>PARTNER</h4>
+                    <a href="https://eisbuchen.de" target="_blank" rel="noopener" class="cyan-text">Eiswagen buchen auf eisbuchen.de</a>
+                </div>
+                <div class="footer-col">
+                    <h4>SOCIAL</h4>
+                    <div class="social-links">
+                        <a href="#" class="cyan-text">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

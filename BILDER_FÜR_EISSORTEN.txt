@@ -1,0 +1,71 @@
+BENÖTIGTE BILDER FÜR DIE EISSORTEN-SEKTION
+===========================================
+
+Du musst folgende Bilder von eisfavorite.de herunterladen:
+
+METHODE - Browser DevTools (Am besten):
+---------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Drücke F12 (Developer Tools öffnen)
+
+3. Klicke auf "Network" oder "Netzwerk" Tab
+
+4. Drücke F5 (Seite neu laden)
+
+5. Klicke auf "Img" Filter
+
+6. Suche nach den Bildern und lade sie herunter
+
+
+BENÖTIGTE BILDER:
+-----------------
+
+📍 SPAGHETTI-EIS (2 Bilder):
+   ✓ spaghetti-vanille.jpg
+   ✓ spaghetti-schoko.jpg
+
+   Speicherort: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+📍 EINZELNE EISSORTEN (5 Bilder):
+   ✓ dunkle-schokolade.jpg
+   ✓ bourbon-vanille.jpg
+   ✓ pistazie.jpg
+   ✓ garten-erdbeere.jpg
+   ✓ delfino.jpg
+
+   Speicherort: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+ALTERNATIVE - Rechtsklick auf Website:
+--------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Scrolle zur Eissorten-Sektion
+
+3. Rechtsklick auf jedes Bild
+
+4. "Bild speichern unter..." oder "Save image as..."
+
+5. Speichere mit dem exakten Namen wie oben angegeben
+
+
+WICHTIG:
+--------
+Die Dateinamen MÜSSEN EXAKT so sein wie oben angegeben!
+Alle Bilder müssen im JPG-Format sein.
+
+Nach dem Download:
+- Öffne index.html im Browser
+- Scrolle zur Eissorten-Sektion
+- Alle Bilder sollten nun angezeigt werden!
+
+
+WENN BILDER NICHT LADEN:
+-------------------------
+- Überprüfe, ob die Dateinamen korrekt sind (Groß-/Kleinschreibung!)
+- Überprüfe, ob die Bilder im richtigen Ordner sind (images/)
+- Überprüfe, ob die Bilder das richtige Format haben (.jpg)

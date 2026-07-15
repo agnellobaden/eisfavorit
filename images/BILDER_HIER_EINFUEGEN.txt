@@ -1,0 +1,19 @@
+Bitte fügen Sie folgende Bilder in diesen Ordner ein:
+
+WICHTIGE BILDER:
+- eiswagen.jpg (Hauptbild des Eiswagens - wird im Schema.org Markup verwendet)
+- logo.png (Optional: Logo für die Website)
+- hero-background.jpg (Optional: Hintergrundbild für die Hero-Section)
+
+EMPFOHLENE ZUSÄTZLICHE BILDER:
+- hochzeit-1.jpg, hochzeit-2.jpg (Bilder von Hochzeitsevents)
+- firmenfeier.jpg (Bilder von Firmenfeiern)
+- schule.jpg (Bilder von Schul-/Kita-Events)
+- vereinsfest.jpg (Bilder von Vereinsfesten)
+- eis-sorten-1.jpg bis eis-sorten-4.jpg (Bilder verschiedener Eissorten)
+
+HINWEISE:
+- Optimieren Sie die Bilder für Web (max. 1920px Breite für große Bilder)
+- Verwenden Sie moderne Formate wie WebP für bessere Performance
+- Achten Sie auf ausreichende Bildqualität aber nicht zu große Dateigrößen
+- Alle Bilder sollten hochauflösend und professionell sein

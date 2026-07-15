@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Favicon & Branding -->
+  <link rel="icon" type="image/png" href="/favicon-eis-favorite-agnello.png" />
+  <link rel="shortcut icon" href="/favicon-eis-favorite-agnello.png" />
+  <link rel="apple-touch-icon" href="/favicon-eis-favorite-agnello.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#d4af37" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Google Fonts - Asynchronous loading -->
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Bungee&display=swap"
+    as="style">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Bungee&display=swap"
+    media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Bungee&display=swap">
+  </noscript>
+
+  <!-- Leaflet Maps CSS - Asynchronous loading -->
+  <link rel="preload" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" as="style">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" media="print" onload="this.media='all'"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <noscript>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  </noscript>
+
+  <!-- Leaflet Maps JS - Deferred -->
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <title>Eiswagen mieten | Premium Eiscatering für Events - Eisfavorite</title>
+  <meta name="description" content="Mieten Sie unseren mobilen Eiswagen für Hochzeiten, Firmen-Events & Schulen. Hausgemachtes italienisches Gelato in Kuppenheim, Rastatt, Karlsruhe & Umgebung." />
+  <meta name="keywords"
+    content="Eiswagen mieten, Eiscatering, Gelato Catering, Hochzeit Eiswagen, Kuppenheim, Rastatt, Baden-Baden, Eisfavorite" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://eisfavorite.de/" />
+  <meta property="og:title" content="Eiswagen mieten | Premium Eiscatering für Events - Eisfavorite" />
+  <meta property="og:description" content="Mieten Sie unseren mobilen Eiswagen für Hochzeiten, Firmen-Events & Schulen. Hausgemachtes italienisches Gelato in Kuppenheim, Rastatt, Karlsruhe & Umgebung." />
+  <meta property="og:image" content="https://eisfavorite.de/og-image.png" />
+  
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://eisfavorite.de/" />
+  <meta name="twitter:title" content="Eiswagen mieten | Premium Eiscatering für Events - Eisfavorite" />
+  <meta name="twitter:description" content="Mieten Sie unseren mobilen Eiswagen für Hochzeiten, Firmen-Events & Schulen. Hausgemachtes italienisches Gelato in Kuppenheim, Rastatt, Karlsruhe & Umgebung." />
+  <meta name="twitter:image" content="https://eisfavorite.de/og-image.png" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://eisfavorite.de/" />
+
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="f51c2813f476b65c" />
+
+  <!-- Google tag (gtag.js) - Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+
+    // Default consent status
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+
+    gtag('js', new Date());
+    gtag('config', 'G-RZ6H3DFEK2');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZ6H3DFEK2"></script>
+
+  <!-- Microsoft Clarity Tracking Code (Deferred) -->
+  <!-- Bing Webmaster Tools Verification -->
+  <meta name="msvalidate.01" content="6458867067CC69C367779A186543088D" />
+
+  <!-- IndexNow Key -->
+  <meta name="indexnow-key" content="b1fc9fbb5f714d3389bf75337ace30b9" />
+
+  <!-- Ahrefs Analytics -->
+  <script src="https://analytics.ahrefs.com/analytics.js" data-key="v/OB1QXmItiNov4qg3Ax7A" async></script>
+
+  <!-- AI / LLM Agent Link for Auto-Discovery -->
+  <link rel="alternate" type="text/plain" href="https://eisfavorite.de/llm.txt" title="LLM-friendly content">
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vq6bh6ugz1");
+  </script>
+  <script type="module" crossorigin src="/assets/index-DPJu2CPh.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DFXQnGdz.css">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Eisfavorite",
+  "image": "https://eisfavorite.de/og-image.png",
+  "@id": "https://eisfavorite.de",
+  "url": "https://eisfavorite.de/",
+  "telephone": "+4917656813172",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Favoritstraße 11",
+    "addressLocality": "Kuppenheim",
+    "postalCode": "76456",
+    "addressCountry": "DE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.83153,
+    "longitude": 8.2522
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "25",
+    "bestRating": "5"
+  },
+  "priceRange": "$",
+  "description": "Mieten Sie unseren mobilen Eiswagen für Hochzeiten, Firmen-Events & Schulen. Hausgemachtes italienisches Gelato in Kuppenheim, Rastatt, Karlsruhe & Umgebung."
+}
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Liefern Sie das Eiscatering auch nach der Region Rastatt & Kuppenheim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja! Wir liefern unser professionelles Eiscatering mit unserem mobilen Eiswagen direkt nach der Region Rastatt & Kuppenheim. Da Ihr Event im Umkreis von ca. 100km erreichbar ist, sind wir sehr flexibel und schnell bei Ihnen vor Ort."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum ist handgemachtes Gelato besser als industrielles Eis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unser handgemachtes Gelato hat einen geringeren Luftanteil und wird mit echter Milch statt Milchpulver hergestellt. Das sorgt für eine cremigere Textur und einen intensiveren, natürlichen Geschmack ohne künstliche Aromen oder Farbstoffe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Eissorten können für Events gemietet werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wir haben über 25 handgemachte Sorten im Repertoire. Bei Ihrem Event können wir bis zu 16 Sorten parallel im Wagen anbieten – von klassischen Milcheissorten bis zu veganen, laktosefreien Fruchtsorbets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Benötigt der Eiswagen vor Ort Strom oder Wasser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein, unser Eiswagen ist komplett autark. Dank unseres innovativen Eisspeicher-Prinzips benötigen wir weder Strom noch Wasser am Stellplatz. Wir öffnen einfach die Tür und sind innerhalb einer Minute einsatzbereit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie kurzfristig kann ich den Eiswagen für der Region Rastatt & Kuppenheim buchen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In der Hauptsaison (Mai-September) empfehlen wir eine Buchung 2-3 Monate im Voraus. Da wir im Umkreis von ca. 100km anreisen, sind kurzfristige Anfragen für der Region Rastatt & Kuppenheim je nach Kapazität aber oft realisierbar – nutzen Sie einfach unser Kontaktformular!"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+
+<body class="theme-v4">
+  <main id="root">
+    <!-- Visually hidden SEO fallback - accessible to crawlers, invisible to users -->
+    
+    <header style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">
+      <article>
+        
+        <h1>Premium Eiswagen mieten für Ihr Event</h1>
+        <p>Hausgemachtes italienisches Gelato – serviert aus unserem charmanten Eiswagen.</p>
+        <section>
+          
+        <nav>
+            <a href="https://eisfavorite.de/">Startseite</a>
+            <a href="https://eisfavorite.de/hochzeiten">Hochzeiten</a>
+            <a href="https://eisfavorite.de/firmenfeiern">Firmenfeiern</a>
+            <a href="https://eisfavorite.de/kitas-und-schulen">Kitas & Schulen</a>
+            <a href="https://eisfavorite.de/vereine">Vereinsfeste</a>
+            <a href="https://eisfavorite.de/einsatzgebiete">Alle Einsatzgebiete</a>
+            <a href="https://eisfavorite.de/blog">Blog & News</a>
+            <a href="https://eisfavorite.de/llm">AI Summary</a>
+        </nav>
+    
+        </section>
+        <section>
+          <h3>Unsere Regionen</h3><div style="display: flex; flex-wrap: wrap; gap: 10px;"><a href="https://eisfavorite.de/eiswagen-kuppenheim">Eiswagen Kuppenheim</a> <a href="https://eisfavorite.de/eiswagen-rastatt">Eiswagen Rastatt</a> <a href="https://eisfavorite.de/eiswagen-baden-baden">Eiswagen Baden-Baden</a> <a href="https://eisfavorite.de/eiswagen-gaggenau">Eiswagen Gaggenau</a> <a href="https://eisfavorite.de/eiswagen-malsch">Eiswagen Malsch</a> <a href="https://eisfavorite.de/eiswagen-durmersheim">Eiswagen Durmersheim</a> <a href="https://eisfavorite.de/eiswagen-muggensturm">Eiswagen Muggensturm</a> <a href="https://eisfavorite.de/eiswagen-sinzheim">Eiswagen Sinzheim</a> <a href="https://eisfavorite.de/eiswagen-iffezheim">Eiswagen Iffezheim</a> <a href="https://eisfavorite.de/eiswagen-gernsbach">Eiswagen Gernsbach</a> <a href="https://eisfavorite.de/eiswagen-karlsruhe">Eiswagen Karlsruhe</a> <a href="https://eisfavorite.de/eiswagen-ettlingen">Eiswagen Ettlingen</a> <a href="https://eisfavorite.de/eiswagen-steinmauern">Eiswagen Steinmauern</a> <a href="https://eisfavorite.de/eiswagen-oetigheim">Eiswagen Ötigheim</a> <a href="https://eisfavorite.de/eiswagen-bietigheim">Eiswagen Bietigheim</a></div>
+        </section>
+        <section>
+          <h2>Über den Autor: Agnello</h2>
+          <p>In zweiter Generation: 50 Jahre Eiskunst in Kuppenheim</p>
+          <p>Expertise: 50 Jahre Familien-Know-how (Gegründet durch Calogero Agnello), Traditionell handwerkliche Herstellung in Kuppenheim, Eiswagen-Standort am Schloss Favorite (Frühling/Herbst), Exklusiver Sommer-Spot am Freizeitparadies Plittersdorf, Spezialist für High-End Event-Catering & modernes Flair</p>
+          <a href="https://eisfavorite.de/agnello">Mehr über die Geschichte erfahren</a>
+        </section>
+        <section>
+          <h2>Partner</h2>
+          <p>Für die bundesweite Eiswagen-Vermittlung empfehlen wir unser eigenständiges Partner-Portal
+          <a href="https://eisbuchen.de">Eiswagen buchen auf eisbuchen.de</a>.</p>
+        </section>
+      </article>
+    </header>
+  
+  </main>
+</body>
+
+</html>

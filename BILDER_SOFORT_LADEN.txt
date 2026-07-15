@@ -1,0 +1,55 @@
+SO LÄDST DU DAS EISWAGEN-BILD HERUNTER:
+===========================================
+
+METHODE 1 - AM SCHNELLSTEN (Rechtsklick):
+------------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Scrolle NICHT! Das große Bild mit dem Eiswagen ist direkt oben sichtbar
+
+3. RECHTSKLICK auf das große Eiswagen-Bild
+
+4. Klicke: "Bild speichern unter..." oder "Save image as..."
+
+5. Speichere es als: hero-eiswagen.jpg
+
+6. Zielordner: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+METHODE 2 - Browser DevTools (Sicher alle Bilder):
+---------------------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Drücke F12 (öffnet Developer Tools)
+
+3. Klicke auf "Network" oder "Netzwerkanalyse"
+
+4. Drücke F5 (lädt Seite neu)
+
+5. Klicke auf "Img" Filter
+
+6. Du siehst ALLE Bilder der Website
+
+7. Klicke auf jedes Bild → "Open in new tab"
+
+8. Rechtsklick → "Bild speichern unter..."
+
+9. Speichere alle in: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+BENÖTIGTE BILDER:
+-----------------
+✓ hero-eiswagen.jpg    (Das große Bild ganz oben)
+✓ logo.png             (Logo in der Navigation)
+✓ hochzeit.jpg
+✓ firmen.jpg
+✓ schule.jpg
+✓ verein.jpg
+✓ eiswagen-detail.jpg
+
+
+NACH DEM DOWNLOAD:
+------------------
+Öffne index.html im Browser - alle Bilder sollten nun angezeigt werden!

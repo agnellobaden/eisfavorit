@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entfernungsberechnung Testen - Eisfavorite</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #764ba2;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .test-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .test-result {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        button {
+            background: #764ba2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #5a3d7a;
+        }
+        .input-group {
+            margin: 15px 0;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #764ba2;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Entfernungsberechnung Test-Tool</h1>
+
+        <div class="test-box">
+            <h2>Manuelle Adresseingabe</h2>
+            <div class="input-group">
+                <input type="text" id="manual-address" placeholder="z.B. Eichenweg 4, Gaggenau" value="Eichenweg 4, Gaggenau">
+            </div>
+            <button onclick="testManualAddress()">Entfernung berechnen</button>
+            <div id="manual-result"></div>
+        </div>
+
+        <div class="test-box">
+            <h2>Vordefinierte Test-Adressen</h2>
+            <button onclick="testAddress('Rastatt')">Rastatt testen</button>
+            <button onclick="testAddress('Baden-Baden')">Baden-Baden testen</button>
+            <button onclick="testAddress('Gaggenau')">Gaggenau testen</button>
+            <button onclick="testAddress('Bühl')">Bühl testen</button>
+            <button onclick="testAddress('Karlsruhe')">Karlsruhe testen</button>
+            <button onclick="testAddress('Hauptstraße 1, Bischweiler')">Bischweiler testen</button>
+            <button onclick="testAddress('Eichenweg 4, Gaggenau')">Eichenweg 4, Gaggenau</button>
+            <button onclick="testAddress('Murgtalstraße 20, Gernsbach')">Gernsbach testen</button>
+            <div id="test-results"></div>
+        </div>
+
+        <div class="test-box">
+            <h2>Preistabelle</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Stadt</th>
+                        <th>Geschätzte Entfernung</th>
+                        <th>Anfahrtskosten</th>
+                    </tr>
+                </thead>
+                <tbody id="price-table">
+                </tbody>
+            </table>
+        </div>
+
+        <div class="test-box">
+            <h2>Debug-Konsole</h2>
+            <div id="debug-console" style="background: #2d3748; color: #f7fafc; padding: 15px; border-radius: 5px; font-family: monospace; font-size: 12px; max-height: 200px; overflow-y: auto;">
+                Bereit für Tests...
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Known cities with distances and fees
+        const knownCities = {
+            'rastatt': { km: 12, fee: 45 },
+            'baden-baden': { km: 18, fee: 45 },
+            'gaggenau': { km: 8, fee: 45 },
+            'bühl': { km: 15, fee: 45 },
+            'bischweiler': { km: 8, fee: 45 },
+            'ettlingen': { km: 25, fee: 55 },
+            'karlsruhe': { km: 35, fee: 65 },
+            'gernsbach': { km: 12, fee: 45 },
+            'malsch': { km: 20, fee: 55 },
+            'muggensturm': { km: 6, fee: 20 },
+            'kuppenheim': { km: 0, fee: 20 },
+            'ötigheim': { km: 5, fee: 20 },
+            'bietigheim': { km: 7, fee: 45 },
+            'durmersheim': { km: 10, fee: 45 },
+            'rheinmünster': { km: 20, fee: 55 }
+        };
+
+        // Populate price table
+        function populatePriceTable() {
+            const tbody = document.getElementById('price-table');
+            tbody.innerHTML = '';
+
+            Object.entries(knownCities).sort((a, b) => a[1].km - b[1].km).forEach(([city, data]) => {
+                const row = tbody.insertRow();
+                row.insertCell(0).textContent = city.charAt(0).toUpperCase() + city.slice(1);
+                row.insertCell(1).textContent = `${data.km} km`;
+                row.insertCell(2).textContent = `${data.fee} €`;
+            });
+        }
+
+        // Debug log function
+        function debugLog(message, type = 'info') {
+            const console = document.getElementById('debug-console');
+            const time = new Date().toLocaleTimeString();
+            const color = type === 'error' ? '#ff6b6b' : type === 'success' ? '#51cf66' : '#74c0fc';
+            console.innerHTML += `<div style="color: ${color}">[${time}] ${message}</div>`;
+            console.scrollTop = console.scrollHeight;
+        }
+
+        // Test manual address
+        function testManualAddress() {
+            const address = document.getElementById('manual-address').value;
+            if (address) {
+                testAddress(address);
+            }
+        }
+
+        // Test address function
+        async function testAddress(address) {
+            const resultDiv = document.getElementById('test-results');
+            const manualResultDiv = document.getElementById('manual-result');
+            const targetDiv = address === document.getElementById('manual-address').value ? manualResultDiv : resultDiv;
+
+            debugLog(`Testing address: ${address}`, 'info');
+
+            // Check fallback first
+            const addressLower = address.toLowerCase();
+            let fallbackResult = null;
+
+            for (const [city, data] of Object.entries(knownCities)) {
+                if (addressLower.includes(city)) {
+                    fallbackResult = { city, ...data };
+                    break;
+                }
+            }
+
+            if (fallbackResult) {
+                targetDiv.innerHTML = `
+                    <div class="test-result warning">
+                        <strong>Fallback-Ergebnis für "${address}":</strong><br>
+                        Stadt erkannt: ${fallbackResult.city.charAt(0).toUpperCase() + fallbackResult.city.slice(1)}<br>
+                        Entfernung: ${fallbackResult.km} km (geschätzt)<br>
+                        Anfahrtskosten: ${fallbackResult.fee} €
+                    </div>
+                `;
+                debugLog(`Fallback found: ${fallbackResult.city} - ${fallbackResult.km}km - ${fallbackResult.fee}€`, 'success');
+            } else {
+                targetDiv.innerHTML = `
+                    <div class="test-result error">
+                        <strong>Kein Fallback für "${address}" verfügbar</strong><br>
+                        Diese Adresse ist nicht in der Preisliste.<br>
+                        Bitte kontaktieren Sie uns für ein individuelles Angebot.
+                    </div>
+                `;
+                debugLog(`No fallback found for: ${address}`, 'error');
+            }
+
+            // Try actual API call
+            try {
+                debugLog(`Attempting API call for: ${address}`, 'info');
+
+                const cleanDestination = address.trim() + (address.toLowerCase().includes('deutschland') ? '' : ', Deutschland');
+                const destQuery = encodeURIComponent(cleanDestination);
+
+                const response = await fetch(
+                    `https://nominatim.openstreetmap.org/search?format=json&q=${destQuery}&limit=1&countrycodes=de`
+                );
+
+                if (response.ok) {
+                    const results = await response.json();
+                    if (results && results.length > 0) {
+                        debugLog(`API Success: Found ${results[0].display_name}`, 'success');
+                        targetDiv.innerHTML += `
+                            <div class="test-result success">
+                                <strong>API-Ergebnis:</strong><br>
+                                Gefunden: ${results[0].display_name}<br>
+                                Koordinaten: ${results[0].lat}, ${results[0].lon}
+                            </div>
+                        `;
+                    } else {
+                        debugLog(`API: No results found`, 'error');
+                    }
+                } else {
+                    debugLog(`API Error: ${response.status}`, 'error');
+                }
+            } catch (error) {
+                debugLog(`API Exception: ${error.message}`, 'error');
+                targetDiv.innerHTML += `
+                    <div class="test-result error">
+                        <strong>API-Fehler:</strong> ${error.message}
+                    </div>
+                `;
+            }
+        }
+
+        // Initialize
+        populatePriceTable();
+        debugLog('Test-Tool geladen und bereit', 'success');
+    </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+GOOGLE MAPS API EINRICHTUNG
+===========================
+
+Die Website nutzt jetzt die Google Maps Distance Matrix API für automatische
+Entfernungsberechnung und gestaffelte Anfahrtkosten.
+
+GESTAFFELTE PREISSTRUKTUR:
+--------------------------
+✓ Erste 6km: 20€
+✓ Ab 6km: 45€
+✓ Jede weiteren 10km: +10€ zusätzlich
+
+Beispiele:
+- 5 km → 20€
+- 10 km → 45€
+- 20 km → 55€ (45€ + 10€)
+- 30 km → 65€ (45€ + 20€)
+
+
+GOOGLE MAPS API KEY ERSTELLEN:
+-------------------------------
+
+1. Öffne: https://console.cloud.google.com/
+
+2. Erstelle ein neues Projekt oder wähle ein bestehendes
+
+3. Aktiviere die "Distance Matrix API":
+   - Gehe zu "APIs & Services" > "Library"
+   - Suche nach "Distance Matrix API"
+   - Klicke auf "Enable"
+
+4. Erstelle einen API Key:
+   - Gehe zu "APIs & Services" > "Credentials"
+   - Klicke auf "Create Credentials" > "API Key"
+   - Kopiere den generierten API Key
+
+5. (WICHTIG) Beschränke den API Key:
+   - Klicke auf den API Key
+   - Unter "API restrictions" wähle "Restrict key"
+   - Wähle nur "Distance Matrix API" und "Maps JavaScript API"
+   - Unter "Website restrictions" füge deine Domain hinzu
+
+
+API KEY IN DIE WEBSITE EINFÜGEN:
+---------------------------------
+
+Öffne: index.html
+
+Suche nach Zeile 39:
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+
+Ersetze: YOUR_GOOGLE_MAPS_API_KEY
+Mit: Deinem echten API Key
+
+Beispiel:
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB1234567890abcdefghijklmnopqrstu&libraries=places"></script>
+
+
+SO FUNKTIONIERT ES:
+--------------------
+
+1. Kunde gibt Standort in den "EVENT STANDORT" Feld ein
+2. Kunde klickt auf 🔍 Such-Button
+3. System berechnet Entfernung von Kuppenheim zum Zielort
+4. Anfahrtkosten werden automatisch berechnet:
+   - 0-6km: 20€
+   - >6km: 45€ + (zusätzliche 10km × 10€)
+5. Gesamtpreis wird aktualisiert
+6. Entfernung wird angezeigt: "45 € (12.3 km)"
+
+
+KOSTEN:
+-------
+Google Maps Distance Matrix API:
+- Erste 40.000 Anfragen pro Monat: KOSTENLOS
+- Danach: ~$0.005 pro Anfrage
+
+Für normale Nutzung sollte das kostenlose Kontingent ausreichen.
+
+
+TESTEN:
+-------
+1. Öffne index.html im Browser
+2. Scrolle zum "EIS EVENT PLANER"
+3. Gib einen Standort ein (z.B. "Karlsruhe" oder "Baden-Baden")
+4. Klicke auf 🔍
+5. Die Entfernung wird berechnet und Anfahrtkosten aktualisiert
+
+
+FEHLERBEHEBUNG:
+---------------
+Wenn Fehler auftreten:
+
+✗ "Google Maps API ist noch nicht geladen"
+  → Warte ein paar Sekunden und versuche es erneut
+
+✗ "Standort konnte nicht gefunden werden"
+  → Überprüfe die Schreibweise der Adresse
+
+✗ API funktioniert nicht
+  → Überprüfe ob API Key korrekt eingetragen ist
+  → Überprüfe ob Distance Matrix API aktiviert ist
+  → Überprüfe Browser Console (F12) für Fehlermeldungen
+
+
+WICHTIGE DATEIEN:
+-----------------
+✓ index.html (Zeile 39) - Google Maps API Script
+✓ script.js (Zeilen 336-532) - Planner Logik & Entfernungsberechnung
+
+Ursprungsadresse für Berechnung:
+Favoritstraße 11, 76456 Kuppenheim, Deutschland

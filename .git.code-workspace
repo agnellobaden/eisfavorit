@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../eisfavorit-webseite-main/.git"
+		},
+		{
+			"path": "../eisfavorit-webseite-main/dist"
+		},
+		{
+			"path": "../eisfavorit-webseite-main/node_modules"
+		},
+		{
+			"path": "../eisfavorit-webseite-main/public"
+		},
+		{
+			"path": "../eisfavorit-webseite-main/src"
+		}
+	]
+}

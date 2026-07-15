@@ -1,0 +1,68 @@
+SO LÄDST DU DIE WEBP-DATEI HERUNTER:
+======================================
+
+METHODE 1 - Browser DevTools (Chrome/Firefox):
+-----------------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Drücke F12 (Developer Tools)
+
+3. Klicke auf "Network" Tab
+
+4. Drücke F5 (Seite neu laden)
+
+5. Klicke auf "Img" Filter
+
+6. Suche nach "hero" oder "eiswagen" oder ".webp"
+
+7. Rechtsklick auf die Datei → "Open in new tab"
+
+8. Rechtsklick auf das Bild → "Bild speichern unter..."
+
+9. Speichere als: hero-eiswagen.webp
+
+10. Ziel: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+METHODE 2 - Rechtsklick auf Website:
+-------------------------------------
+
+1. Öffne: https://eisfavorite.de
+
+2. Rechtsklick auf das große Eiswagen-Bild (ganz oben)
+
+3. "Bild speichern unter..."
+
+4. Wenn es als .webp angeboten wird → speichern
+
+5. Sonst speichere als .jpg → wir konvertieren später
+
+
+METHODE 3 - WebP Converter (falls du nur JPG hast):
+----------------------------------------------------
+
+1. Gehe zu: https://cloudconvert.com/jpg-to-webp
+
+2. Lade dein hero-eiswagen.jpg hoch
+
+3. Klicke "Convert"
+
+4. Download die .webp Datei
+
+5. Speichere in: C:\Users\aagne\OneDrive\Desktop\EisFavorite\images\
+
+
+BENÖTIGTE DATEIEN:
+------------------
+✓ hero-eiswagen.webp   (WebP Version - modern, klein)
+✓ hero-eiswagen.jpg    (JPG Fallback - für ältere Browser)
+
+
+HINWEIS:
+--------
+Ich habe den Code bereits angepasst - er lädt automatisch:
+1. ZUERST die .webp Datei (schneller, moderne Browser)
+2. FALLBACK die .jpg Datei (ältere Browser)
+
+Beide Dateien sollten im images/ Ordner liegen!

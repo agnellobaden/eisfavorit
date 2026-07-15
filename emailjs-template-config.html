@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailJS Template Konfiguration - Eisfavorite</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+        }
+        .template-box {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .code-block {
+            background: #2d3748;
+            color: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .info-box {
+            background: #f0f9ff;
+            border-left: 4px solid #3182ce;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .success-box {
+            background: #f0fdf4;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .warning-box {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        ul {
+            line-height: 2;
+        }
+        .btn {
+            background: #667eea;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 5px;
+        }
+        .btn:hover {
+            background: #5a67d8;
+        }
+        .parameter-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .parameter-table th,
+        .parameter-table td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            text-align: left;
+        }
+        .parameter-table th {
+            background: #f8f9fa;
+            font-weight: 600;
+        }
+        .parameter-table td:first-child {
+            font-family: 'Courier New', monospace;
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>EmailJS Template Konfiguration für Eisfavorite</h1>
+
+        <div class="success-box">
+            <strong>✅ Email-Fehler wurde behoben!</strong><br>
+            Der 422 Fehler "The recipients address is empty" wurde korrigiert. Die Email-Parameter sind jetzt richtig konfiguriert.
+        </div>
+
+        <h2>📧 Bestätigungs-Email Template (template_1ioy7xg)</h2>
+
+        <div class="info-box">
+            <strong>ℹ️ Wichtig:</strong> Dieses Template wird automatisch an Kunden gesendet, wenn sie eine Anfrage über das Formular stellen.
+        </div>
+
+        <h3>1. Template im EmailJS Dashboard einrichten</h3>
+
+        <p>Gehen Sie zu Ihrem EmailJS Dashboard und erstellen Sie ein neues Template mit der ID <strong>template_1ioy7xg</strong> oder passen Sie Ihre vorhandene Template-ID im Code an.</p>
+
+        <h3>2. Template Content (HTML)</h3>
+
+        <div class="template-box">
+            <h4>Subject (Betreff):</h4>
+            <div class="code-block">
+Ihre Eiswagen-Anfrage bei Eisfavorite - Bestätigung
+            </div>
+        </div>
+
+        <div class="template-box">
+            <h4>Body (Inhalt):</h4>
+            <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;style&gt;
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #ffffff;
+        }
+        .header {
+            background: linear-gradient(135deg, #764ba2 0%, #f953c6 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+        .content {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+        }
+        .info-box {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        h2 {
+            color: #764ba2;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        .highlight {
+            color: #764ba2;
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #764ba2;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="email-container"&gt;
+        &lt;div class="header"&gt;
+            &lt;h1&gt;🍦 Vielen Dank für Ihre Anfrage!&lt;/h1&gt;
+            &lt;p&gt;Wir haben Ihre Anfrage für den Eiswagen erhalten&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="content"&gt;
+            &lt;p&gt;Liebe/r &lt;strong&gt;{{to_name}}&lt;/strong&gt;,&lt;/p&gt;
+
+            &lt;p&gt;vielen Dank für Ihr Interesse an unserem Premium Eiswagen-Service! Wir haben Ihre Anfrage erhalten und werden uns schnellstmöglich bei Ihnen melden.&lt;/p&gt;
+
+            &lt;h2&gt;📋 Ihre Anfrage im Überblick:&lt;/h2&gt;
+
+            &lt;div class="info-box"&gt;
+                &lt;p&gt;&lt;strong&gt;Art der Veranstaltung:&lt;/strong&gt; {{event_type}}&lt;/p&gt;
+                &lt;p&gt;&lt;strong&gt;Datum:&lt;/strong&gt; {{event_date}}&lt;/p&gt;
+                &lt;p&gt;&lt;strong&gt;Uhrzeit:&lt;/strong&gt; {{event_time}}&lt;/p&gt;
+                &lt;p&gt;&lt;strong&gt;Anzahl Gäste:&lt;/strong&gt; {{guest_count}}&lt;/p&gt;
+                &lt;p&gt;&lt;strong&gt;Veranstaltungsort:&lt;/strong&gt;&lt;br&gt;
+                {{event_street}} {{event_house_number}}&lt;br&gt;
+                {{event_zip_code}} {{event_city}}&lt;/p&gt;
+                {{#if message}}
+                &lt;p&gt;&lt;strong&gt;Ihre Nachricht:&lt;/strong&gt;&lt;br&gt;{{message}}&lt;/p&gt;
+                {{/if}}
+            &lt;/div&gt;
+
+            &lt;h2&gt;⏰ Wie geht es weiter?&lt;/h2&gt;
+
+            &lt;ol&gt;
+                &lt;li&gt;&lt;strong&gt;Prüfung Ihrer Anfrage:&lt;/strong&gt; Wir prüfen die Verfügbarkeit für Ihren Wunschtermin&lt;/li&gt;
+                &lt;li&gt;&lt;strong&gt;Persönlicher Kontakt:&lt;/strong&gt; Innerhalb von 24-48 Stunden melden wir uns bei Ihnen&lt;/li&gt;
+                &lt;li&gt;&lt;strong&gt;Individuelles Angebot:&lt;/strong&gt; Sie erhalten ein maßgeschneidertes Angebot für Ihr Event&lt;/li&gt;
+                &lt;li&gt;&lt;strong&gt;Bestätigung:&lt;/strong&gt; Nach Ihrer Zusage ist Ihr Termin fest gebucht&lt;/li&gt;
+            &lt;/ol&gt;
+
+            &lt;div class="info-box" style="background: #f0fdf4; border-left-color: #10b981;"&gt;
+                &lt;p&gt;&lt;strong&gt;💡 Gut zu wissen:&lt;/strong&gt;&lt;/p&gt;
+                &lt;ul style="margin: 10px 0; padding-left: 20px;"&gt;
+                    &lt;li&gt;Wir haben immer 15 verschiedene Eissorten an Bord&lt;/li&gt;
+                    &lt;li&gt;Unser Eiswagen benötigt keinen Strom- oder Wasseranschluss&lt;/li&gt;
+                    &lt;li&gt;Mindestbestellmenge: 200€ (inkl. Anfahrt)&lt;/li&gt;
+                    &lt;li&gt;Alle Preise verstehen sich zzgl. MwSt.&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+
+            &lt;h2&gt;📞 Haben Sie noch Fragen?&lt;/h2&gt;
+
+            &lt;p&gt;Gerne stehen wir Ihnen für Rückfragen zur Verfügung:&lt;/p&gt;
+
+            &lt;div style="text-align: center; margin: 20px 0;"&gt;
+                &lt;p&gt;
+                    &lt;strong&gt;Telefon:&lt;/strong&gt; &lt;a href="tel:+4917656813172" style="color: #764ba2; text-decoration: none;"&gt;0176 56813172&lt;/a&gt;&lt;br&gt;
+                    &lt;strong&gt;E-Mail:&lt;/strong&gt; &lt;a href="mailto:eisfavorit@gmail.com" style="color: #764ba2; text-decoration: none;"&gt;eisfavorit@gmail.com&lt;/a&gt;
+                &lt;/p&gt;
+
+                &lt;a href="https://eisfavorite.de" class="btn"&gt;Zur Website&lt;/a&gt;
+            &lt;/div&gt;
+
+            &lt;p&gt;Wir freuen uns darauf, Ihr Event zu einem süßen Erlebnis zu machen!&lt;/p&gt;
+
+            &lt;p&gt;Herzliche Grüße,&lt;br&gt;
+            &lt;strong&gt;Ihr Eisfavorite Team&lt;/strong&gt;&lt;br&gt;
+            Favoritstraße 11&lt;br&gt;
+            76456 Kuppenheim&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="footer"&gt;
+            &lt;p&gt;© 2024 Eisfavorite Agnello | Premium Eiswagen-Catering&lt;/p&gt;
+            &lt;p&gt;Diese E-Mail wurde automatisch generiert. Bitte antworten Sie nicht direkt auf diese E-Mail.&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+            </div>
+        </div>
+
+        <h3>3. Template Parameter Konfiguration</h3>
+
+        <p>Stellen Sie sicher, dass diese Parameter in Ihrem EmailJS Template korrekt zugeordnet sind:</p>
+
+        <table class="parameter-table">
+            <thead>
+                <tr>
+                    <th>Parameter Name</th>
+                    <th>Beschreibung</th>
+                    <th>Beispielwert</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>{{to_name}}</td>
+                    <td>Name des Kunden</td>
+                    <td>Max Mustermann</td>
+                </tr>
+                <tr>
+                    <td>{{to_email}}</td>
+                    <td>E-Mail des Kunden (Empfänger)</td>
+                    <td>kunde@example.com</td>
+                </tr>
+                <tr>
+                    <td>{{from_email}}</td>
+                    <td>Ihre E-Mail (Absender)</td>
+                    <td>eisfavorit@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>{{event_type}}</td>
+                    <td>Art der Veranstaltung</td>
+                    <td>Hochzeit</td>
+                </tr>
+                <tr>
+                    <td>{{event_date}}</td>
+                    <td>Datum der Veranstaltung</td>
+                    <td>2024-07-15</td>
+                </tr>
+                <tr>
+                    <td>{{event_time}}</td>
+                    <td>Uhrzeit der Veranstaltung</td>
+                    <td>14:00</td>
+                </tr>
+                <tr>
+                    <td>{{guest_count}}</td>
+                    <td>Anzahl der Gäste</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>{{event_street}}</td>
+                    <td>Straße der Veranstaltung</td>
+                    <td>Hauptstraße</td>
+                </tr>
+                <tr>
+                    <td>{{event_house_number}}</td>
+                    <td>Hausnummer</td>
+                    <td>42</td>
+                </tr>
+                <tr>
+                    <td>{{event_zip_code}}</td>
+                    <td>Postleitzahl</td>
+                    <td>76456</td>
+                </tr>
+                <tr>
+                    <td>{{event_city}}</td>
+                    <td>Stadt/Ort</td>
+                    <td>Kuppenheim</td>
+                </tr>
+                <tr>
+                    <td>{{message}}</td>
+                    <td>Nachricht des Kunden</td>
+                    <td>Wir möchten gerne...</td>
+                </tr>
+                <tr>
+                    <td>{{phone_number}}</td>
+                    <td>Telefonnummer des Kunden</td>
+                    <td>0176 12345678</td>
+                </tr>
+                <tr>
+                    <td>{{reply_to}}</td>
+                    <td>Reply-To E-Mail</td>
+                    <td>eisfavorit@gmail.com</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>⚙️ EmailJS Template Einstellungen</h2>
+
+        <div class="warning-box">
+            <strong>⚠️ Wichtige Einstellungen im EmailJS Dashboard:</strong>
+        </div>
+
+        <ol>
+            <li><strong>To Email:</strong> Setzen Sie das Feld auf <code>{{to_email}}</code></li>
+            <li><strong>From Name:</strong> Setzen Sie auf "Eisfavorite Agnello"</li>
+            <li><strong>From Email:</strong> Setzen Sie auf <code>{{from_email}}</code> oder Ihre verifizierte E-Mail</li>
+            <li><strong>Reply To:</strong> Setzen Sie auf <code>{{reply_to}}</code></li>
+        </ol>
+
+        <h2>🧪 Template testen</h2>
+
+        <p>So testen Sie das Template:</p>
+
+        <ol>
+            <li>Öffnen Sie Ihr EmailJS Dashboard</li>
+            <li>Navigieren Sie zu "Email Templates"</li>
+            <li>Wählen Sie Ihr Template aus</li>
+            <li>Klicken Sie auf "Test It"</li>
+            <li>Füllen Sie die Test-Parameter aus:
+                <ul>
+                    <li><strong>to_email:</strong> Ihre Test-Email-Adresse</li>
+                    <li><strong>to_name:</strong> Test Kunde</li>
+                    <li><strong>from_email:</strong> eisfavorit@gmail.com</li>
+                    <li>Weitere Parameter nach Bedarf...</li>
+                </ul>
+            </li>
+            <li>Klicken Sie auf "Send Test Email"</li>
+        </ol>
+
+        <div class="success-box">
+            <strong>✅ Erfolgreich konfiguriert wenn:</strong>
+            <ul>
+                <li>Die Test-Email erfolgreich versendet wird (Status 200)</li>
+                <li>Die Email im Postfach des Empfängers ankommt</li>
+                <li>Alle Variablen korrekt ersetzt werden</li>
+                <li>Das Design korrekt dargestellt wird</li>
+            </ul>
+        </div>
+
+        <h2>📝 Code-Anpassungen</h2>
+
+        <p>Falls Sie eine andere Template-ID verwenden möchten, ändern Sie diese Zeile in <code>script.js</code>:</p>
+
+        <div class="code-block">
+// Zeile 247 in script.js
+emailjs.send('service_bei4hvx', 'template_1ioy7xg', confirmationParams, '3idcaupgKClKxWvX8')
+                                   ^^^^^^^^^^^^^^^^
+                                   Ihre Template-ID hier eintragen
+        </div>
+
+        <div class="info-box">
+            <strong>💡 Tipp:</strong> Erstellen Sie zwei separate Templates:
+            <ul>
+                <li><strong>template_6aq2k69:</strong> Für die Benachrichtigung an Sie selbst</li>
+                <li><strong>template_1ioy7xg:</strong> Für die Bestätigung an den Kunden</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" class="btn">Zurück zur Website</a>
+            <a href="https://dashboard.emailjs.com" target="_blank" class="btn">EmailJS Dashboard öffnen</a>
+        </div>
+    </div>
+</body>
+</html>
